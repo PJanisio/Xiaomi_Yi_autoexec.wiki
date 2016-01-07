@@ -7,7 +7,8 @@ Autoexec.ash scripts are files that can be used with the Xiaomi Yi camera to alt
 
 ## How autoexec.ash works?
 
-Autoexec scripts may contain a command or sequence of commands that the camera understands. When the camera is powered on, it reads the autoexec.ash script as part of it's startup sequence and executes the commands in the script from beginning to end, without interruption. The commands that are executed are effective only during the immediate session in use and are not permanently installed in the camera. So, when he camera is powered off, all commands are forgotten and the settings in the camera revert to whatever firmware setup is present.
+Autoexec scripts may contain a command or sequence of commands that the camera understands. When the camera is powered on, it reads the autoexec.ash script as part of it's startup sequence and executes the commands in the script from beginning to end, without interruption. The commands that are executed are effective only during the immediate session in use and are not permanently installed in the camera. So, when he camera is powered off, all commands are forgotten and the settings in the camera revert to whatever firmware setup is present. 
+In special cases, scripts can be 'installed' in internal memory of camera and stay forever. Example of such behaviour can be seen in [lost_camera script](https://github.com/PJanisio/Xiaomi_Yi_autoexec/tree/master/lost_camera).
 
 
 ***
